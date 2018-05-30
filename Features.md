@@ -1,3 +1,5 @@
+SkyWars comes with many features, feel free to update this page in case we miss things out.
+
 - **Scoring system**<br>
 A scoring system allows you to give/take players points for kills, deaths and wins. Values for scores can be configured in the config.
   - **Scoreboards**<br>
