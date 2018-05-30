@@ -1,4 +1,4 @@
 # SkyWars Wiki
 ### Categories
-- Features
+- [Features](https://github.com/Muqsit/SkyWars/wiki/Features)
 - Create a SkyWars game/arena.
